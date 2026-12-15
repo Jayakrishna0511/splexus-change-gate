@@ -1,0 +1,97 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 680" font-family="Segoe UI, Arial, sans-serif" font-size="14" fill="#1f2933" role="img" aria-label="Change Gate architecture: events are saved to a log on disk, then applied in order to a deterministic rulebook engine; on start-up the log is replayed to rebuild the state.">
+  <defs>
+    <marker id="arrow" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="8" markerHeight="8" orient="auto-start-reverse">
+      <path d="M0 0 L10 5 L0 10 Z" fill="#52606d"/>
+    </marker>
+    <marker id="arrowBlue" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="8" markerHeight="8" orient="auto-start-reverse">
+      <path d="M0 0 L10 5 L0 10 Z" fill="#1d5fbf"/>
+    </marker>
+  </defs>
+  <rect width="1200" height="680" fill="#ffffff"/>
+  <text x="30" y="40" font-size="22" font-weight="600">Change Gate: architecture</text>
+
+  <!-- senders -->
+  <text x="30" y="98" font-weight="600">Who sends events</text>
+  <g fill="#f5f7fa" stroke="#9aa5b1">
+    <rect x="30" y="115" width="180" height="58" rx="6"/>
+    <rect x="30" y="190" width="180" height="58" rx="6"/>
+    <rect x="30" y="265" width="180" height="58" rx="6"/>
+    <rect x="30" y="340" width="180" height="58" rx="6"/>
+  </g>
+  <g text-anchor="middle">
+    <text x="120" y="140" font-weight="600">AI agent (untrusted)</text><text x="120" y="160" font-size="13">proposes changes</text>
+    <text x="120" y="215" font-weight="600">Managers, CAB</text><text x="120" y="235" font-size="13">approve or revoke</text>
+    <text x="120" y="290" font-weight="600">Engineers</text><text x="120" y="310" font-size="13">execute, complete</text>
+    <text x="120" y="365" font-weight="600">Admin systems</text><text x="120" y="385" font-size="13">servers, users, runbooks</text>
+  </g>
+  <path d="M210 144 H230 V369 H210 M210 219 H230 M210 294 H230" fill="none" stroke="#52606d" stroke-width="1.5"/>
+
+  <!-- service boundary -->
+  <rect x="330" y="70" width="840" height="430" rx="10" fill="none" stroke="#52606d" stroke-width="1.5"/>
+  <text x="346" y="94" font-weight="600">Change Gate service (one Docker container, port 8080)</text>
+
+  <!-- server.py -->
+  <rect x="350" y="205" width="130" height="100" rx="6" fill="#f5f7fa" stroke="#52606d"/>
+  <g text-anchor="middle">
+    <text x="415" y="234" font-weight="600">server.py</text><text x="415" y="258" font-size="13">HTTP in and out</text><text x="415" y="277" font-size="13">reads the JSON</text>
+  </g>
+  <line x1="230" y1="235" x2="348" y2="235" stroke="#52606d" stroke-width="1.5" marker-end="url(#arrow)"/>
+  <text x="280" y="225" font-size="13" text-anchor="middle">1. events</text>
+  <line x1="348" y1="278" x2="234" y2="278" stroke="#52606d" stroke-width="1.5" marker-end="url(#arrow)"/>
+  <text x="284" y="298" font-size="13" text-anchor="middle">5. results</text>
+
+  <!-- store.py -->
+  <rect x="560" y="205" width="130" height="100" rx="6" fill="#f5f7fa" stroke="#52606d"/>
+  <g text-anchor="middle">
+    <text x="625" y="234" font-weight="600">store.py</text><text x="625" y="258" font-size="13">one lock, so events</text><text x="625" y="277" font-size="13">stay in order</text>
+  </g>
+  <line x1="480" y1="235" x2="558" y2="235" stroke="#52606d" stroke-width="1.5" marker-end="url(#arrow)"/>
+  <line x1="558" y1="278" x2="482" y2="278" stroke="#52606d" stroke-width="1.5" marker-end="url(#arrow)"/>
+
+  <!-- gate boundary -->
+  <rect x="780" y="110" width="370" height="370" rx="8" fill="#eef4fc" stroke="#1d5fbf"/>
+  <text x="796" y="134" font-weight="600">gate.py: the rulebook (in memory)</text>
+  <line x1="690" y1="235" x2="778" y2="235" stroke="#52606d" stroke-width="1.5" marker-end="url(#arrow)"/>
+  <text x="734" y="225" font-size="13" text-anchor="middle">3. apply</text>
+  <line x1="778" y1="278" x2="692" y2="278" stroke="#52606d" stroke-width="1.5" marker-end="url(#arrow)"/>
+  <text x="736" y="298" font-size="13" text-anchor="middle">4. code</text>
+
+  <!-- gate steps -->
+  <g fill="#ffffff" stroke="#1d5fbf">
+    <rect x="796" y="150" width="180" height="56" rx="6"/>
+    <rect x="796" y="236" width="180" height="56" rx="6"/>
+    <rect x="796" y="322" width="180" height="56" rx="6"/>
+    <rect x="796" y="408" width="180" height="56" rx="6"/>
+    <rect x="1026" y="286" width="110" height="56" rx="6"/>
+    <rect x="1026" y="360" width="110" height="56" rx="6"/>
+  </g>
+  <g text-anchor="middle">
+    <text x="886" y="174" font-weight="600">Seen this event_id?</text><text x="886" y="194" font-size="13">yes: return first result</text>
+    <text x="886" y="260" font-weight="600">validation.py</text><text x="886" y="280" font-size="13">is it well formed?</text>
+    <text x="886" y="346" font-weight="600">Event handler</text><text x="886" y="366" font-size="13">all checks, in order</text>
+    <text x="886" y="432" font-weight="600">Update state</text><text x="886" y="452" font-size="13">only if all checks pass</text>
+    <text x="1081" y="310" font-weight="600">graph.py</text><text x="1081" y="330" font-size="13">blast radius, tier</text>
+    <text x="1081" y="384" font-weight="600">approvals.py</text><text x="1081" y="404" font-size="13">who counts</text>
+  </g>
+  <g stroke="#1d5fbf" stroke-width="1.5" fill="none">
+    <line x1="886" y1="206" x2="886" y2="234" marker-end="url(#arrowBlue)"/>
+    <line x1="886" y1="292" x2="886" y2="320" marker-end="url(#arrowBlue)"/>
+    <line x1="886" y1="378" x2="886" y2="406" marker-end="url(#arrowBlue)"/>
+    <path d="M976 350 H1000 M1000 314 V388 M1000 314 H1024" marker-end="url(#arrowBlue)"/>
+    <path d="M1000 388 H1024" marker-end="url(#arrowBlue)"/>
+  </g>
+  <g font-size="13" fill="#1d5fbf">
+    <text x="896" y="225">new</text><text x="896" y="311">valid</text><text x="896" y="397">OK</text><text x="984" y="306" text-anchor="middle">asks</text>
+  </g>
+
+  <!-- disk -->
+  <path d="M530 568 V632 A95 14 0 0 0 720 632 V568" fill="#fff8e6" stroke="#a86b00" stroke-width="1.5"/>
+  <ellipse cx="625" cy="568" rx="95" ry="14" fill="#fff8e6" stroke="#a86b00" stroke-width="1.5"/>
+  <text x="625" y="606" text-anchor="middle" font-weight="600">events.jsonl</text>
+  <text x="625" y="627" text-anchor="middle" font-size="13">log on disk</text>
+  <line x1="625" y1="305" x2="625" y2="551" stroke="#52606d" stroke-width="1.5" marker-end="url(#arrow)"/>
+  <text x="615" y="400" font-size="13" text-anchor="end">2. save first,</text><text x="615" y="418" font-size="13" text-anchor="end">before applying</text>
+  <path d="M720 600 H965 V483" fill="none" stroke="#a86b00" stroke-width="2" stroke-dasharray="7 5" marker-end="url(#arrow)"/>
+  <text x="740" y="625" font-size="13">On start-up: replay every saved event to rebuild the state</text>
+  <text x="30" y="585" font-size="13">The log is in a Docker volume,</text><text x="30" y="604" font-size="13">outside the container, so it</text><text x="30" y="623" font-size="13">survives a restart.</text>
+</svg>

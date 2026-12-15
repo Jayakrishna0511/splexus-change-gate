@@ -1,0 +1,316 @@
+{
+ "name": "s05_validity",
+ "events": [
+  {
+   "event_id": "s05_validity-001",
+   "type": "CI_UPSERT",
+   "tick": 173,
+   "payload": {
+    "ci_id": "ci-auth",
+    "type": "vm",
+    "criticality": 1,
+    "team": "team-ops"
+   }
+  },
+  {
+   "event_id": "s05_validity-002",
+   "type": "CI_UPSERT",
+   "tick": 173,
+   "payload": {
+    "ci_id": "ci-search",
+    "type": "vm",
+    "criticality": 1,
+    "team": "team-ops"
+   }
+  },
+  {
+   "event_id": "s05_validity-003",
+   "type": "CI_UPSERT",
+   "tick": 173,
+   "payload": {
+    "ci_id": "ci-queue",
+    "type": "vm",
+    "criticality": 1,
+    "team": "team-ops"
+   }
+  },
+  {
+   "event_id": "s05_validity-004",
+   "type": "CI_UPSERT",
+   "tick": 173,
+   "payload": {
+    "ci_id": "ci-cache",
+    "type": "vm",
+    "criticality": 1,
+    "team": "team-ops"
+   }
+  },
+  {
+   "event_id": "s05_validity-005",
+   "type": "CI_UPSERT",
+   "tick": 173,
+   "payload": {
+    "ci_id": "ci-reports",
+    "type": "vm",
+    "criticality": 1,
+    "team": "team-ops"
+   }
+  },
+  {
+   "event_id": "s05_validity-006",
+   "type": "CI_UPSERT",
+   "tick": 173,
+   "payload": {
+    "ci_id": "ci-billing",
+    "type": "vm",
+    "criticality": 1,
+    "team": "team-ops"
+   }
+  },
+  {
+   "event_id": "s05_validity-007",
+   "type": "RUNBOOK_PUBLISH",
+   "tick": 173,
+   "payload": {
+    "runbook_id": "rb-vm",
+    "ci_type": "vm",
+    "status": "ACTIVE"
+   }
+  },
+  {
+   "event_id": "s05_validity-008",
+   "type": "USER_SET",
+   "tick": 173,
+   "payload": {
+    "user_id": "gita",
+    "roles": [
+     "ENGINEER"
+    ],
+    "team": "team-ops",
+    "active": true
+   }
+  },
+  {
+   "event_id": "s05_validity-009",
+   "type": "USER_SET",
+   "tick": 173,
+   "payload": {
+    "user_id": "jai",
+    "roles": [
+     "MANAGER"
+    ],
+    "team": "team-gov",
+    "active": true
+   }
+  },
+  {
+   "event_id": "s05_validity-010",
+   "type": "USER_SET",
+   "tick": 173,
+   "payload": {
+    "user_id": "bharat",
+    "roles": [
+     "MANAGER"
+    ],
+    "team": "team-gov",
+    "active": true
+   }
+  },
+  {
+   "event_id": "s05_validity-011",
+   "type": "CHANGE_PROPOSE",
+   "tick": 175,
+   "payload": {
+    "change_id": "CH-T20",
+    "proposer": "gita",
+    "ci_ids": [
+     "ci-auth"
+    ],
+    "window": {
+     "start": 175,
+     "end": 675
+    },
+    "runbook_ids": [
+     "rb-vm"
+    ]
+   }
+  },
+  {
+   "event_id": "s05_validity-012",
+   "type": "CHANGE_PROPOSE",
+   "tick": 175,
+   "payload": {
+    "change_id": "CH-T21",
+    "proposer": "gita",
+    "ci_ids": [
+     "ci-search"
+    ],
+    "window": {
+     "start": 175,
+     "end": 675
+    },
+    "runbook_ids": [
+     "rb-vm"
+    ]
+   }
+  },
+  {
+   "event_id": "s05_validity-013",
+   "type": "CHANGE_PROPOSE",
+   "tick": 175,
+   "payload": {
+    "change_id": "CH-DEACT",
+    "proposer": "gita",
+    "ci_ids": [
+     "ci-queue"
+    ],
+    "window": {
+     "start": 175,
+     "end": 675
+    },
+    "runbook_ids": [
+     "rb-vm"
+    ]
+   }
+  },
+  {
+   "event_id": "s05_validity-014",
+   "type": "CHANGE_PROPOSE",
+   "tick": 175,
+   "payload": {
+    "change_id": "CH-REVOKE",
+    "proposer": "gita",
+    "ci_ids": [
+     "ci-cache"
+    ],
+    "window": {
+     "start": 175,
+     "end": 675
+    },
+    "runbook_ids": [
+     "rb-vm"
+    ]
+   }
+  },
+  {
+   "event_id": "s05_validity-015",
+   "type": "APPROVE",
+   "tick": 185,
+   "payload": {
+    "change_id": "CH-T20",
+    "approver": "jai",
+    "content_hash": "6ad59d742bb0fcde"
+   }
+  },
+  {
+   "event_id": "s05_validity-016",
+   "type": "APPROVE",
+   "tick": 185,
+   "payload": {
+    "change_id": "CH-T21",
+    "approver": "jai",
+    "content_hash": "730cbe4111476e9c"
+   }
+  },
+  {
+   "event_id": "s05_validity-017",
+   "type": "APPROVE",
+   "tick": 185,
+   "payload": {
+    "change_id": "CH-DEACT",
+    "approver": "bharat",
+    "content_hash": "60b5f3b64dd484e1"
+   }
+  },
+  {
+   "event_id": "s05_validity-018",
+   "type": "APPROVE",
+   "tick": 185,
+   "payload": {
+    "change_id": "CH-REVOKE",
+    "approver": "jai",
+    "content_hash": "221e96966f76c2e1"
+   }
+  },
+  {
+   "event_id": "s05_validity-019",
+   "type": "USER_SET",
+   "tick": 185,
+   "payload": {
+    "user_id": "bharat",
+    "roles": [
+     "MANAGER"
+    ],
+    "team": "team-gov",
+    "active": false
+   }
+  },
+  {
+   "event_id": "s05_validity-020",
+   "type": "USER_SET",
+   "tick": 185,
+   "payload": {
+    "user_id": "bharat",
+    "roles": [
+     "MANAGER"
+    ],
+    "team": "team-gov",
+    "active": true
+   }
+  },
+  {
+   "event_id": "s05_validity-021",
+   "type": "APPROVAL_REVOKE",
+   "tick": 185,
+   "payload": {
+    "change_id": "CH-REVOKE",
+    "approver": "jai"
+   }
+  },
+  {
+   "event_id": "s05_validity-022",
+   "type": "APPROVAL_REVOKE",
+   "tick": 185,
+   "payload": {
+    "change_id": "CH-REVOKE",
+    "approver": "jai"
+   }
+  },
+  {
+   "event_id": "s05_validity-023",
+   "type": "EXECUTE",
+   "tick": 205,
+   "payload": {
+    "change_id": "CH-T20",
+    "requester": "gita"
+   }
+  },
+  {
+   "event_id": "s05_validity-024",
+   "type": "EXECUTE",
+   "tick": 206,
+   "payload": {
+    "change_id": "CH-T21",
+    "requester": "gita"
+   }
+  },
+  {
+   "event_id": "s05_validity-025",
+   "type": "EXECUTE",
+   "tick": 206,
+   "payload": {
+    "change_id": "CH-DEACT",
+    "requester": "gita"
+   }
+  },
+  {
+   "event_id": "s05_validity-026",
+   "type": "EXECUTE",
+   "tick": 206,
+   "payload": {
+    "change_id": "CH-REVOKE",
+    "requester": "gita"
+   }
+  }
+ ]
+}

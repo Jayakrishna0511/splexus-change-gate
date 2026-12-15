@@ -1,0 +1,420 @@
+{
+ "name": "s06_gating",
+ "events": [
+  {
+   "event_id": "s06_gating-001",
+   "type": "CI_UPSERT",
+   "tick": 229,
+   "payload": {
+    "ci_id": "ci-lib",
+    "type": "lib",
+    "criticality": 1,
+    "team": "team-ops"
+   }
+  },
+  {
+   "event_id": "s06_gating-002",
+   "type": "CI_UPSERT",
+   "tick": 229,
+   "payload": {
+    "ci_id": "ci-win",
+    "type": "lib",
+    "criticality": 1,
+    "team": "team-ops"
+   }
+  },
+  {
+   "event_id": "s06_gating-003",
+   "type": "CI_UPSERT",
+   "tick": 229,
+   "payload": {
+    "ci_id": "ci-frz",
+    "type": "lib",
+    "criticality": 1,
+    "team": "team-ops"
+   }
+  },
+  {
+   "event_id": "s06_gating-004",
+   "type": "CI_UPSERT",
+   "tick": 229,
+   "payload": {
+    "ci_id": "ci-ret",
+    "type": "lib",
+    "criticality": 1,
+    "team": "team-ops"
+   }
+  },
+  {
+   "event_id": "s06_gating-005",
+   "type": "CI_UPSERT",
+   "tick": 229,
+   "payload": {
+    "ci_id": "ci-late",
+    "type": "lib",
+    "criticality": 1,
+    "team": "team-ops"
+   }
+  },
+  {
+   "event_id": "s06_gating-006",
+   "type": "CI_UPSERT",
+   "tick": 229,
+   "payload": {
+    "ci_id": "ci-app",
+    "type": "app",
+    "criticality": 1,
+    "team": "team-ops"
+   }
+  },
+  {
+   "event_id": "s06_gating-007",
+   "type": "DEPENDS_ON",
+   "tick": 229,
+   "payload": {
+    "ci_id": "ci-app",
+    "depends_on_ci_id": "ci-lib"
+   }
+  },
+  {
+   "event_id": "s06_gating-008",
+   "type": "RUNBOOK_PUBLISH",
+   "tick": 229,
+   "payload": {
+    "runbook_id": "rb-lib",
+    "ci_type": "lib",
+    "status": "ACTIVE"
+   }
+  },
+  {
+   "event_id": "s06_gating-009",
+   "type": "RUNBOOK_PUBLISH",
+   "tick": 229,
+   "payload": {
+    "runbook_id": "rb-app",
+    "ci_type": "app",
+    "status": "ACTIVE"
+   }
+  },
+  {
+   "event_id": "s06_gating-010",
+   "type": "USER_SET",
+   "tick": 229,
+   "payload": {
+    "user_id": "lata",
+    "roles": [
+     "ENGINEER"
+    ],
+    "team": "team-ops",
+    "active": true
+   }
+  },
+  {
+   "event_id": "s06_gating-011",
+   "type": "USER_SET",
+   "tick": 229,
+   "payload": {
+    "user_id": "esha",
+    "roles": [
+     "MANAGER"
+    ],
+    "team": "team-gov",
+    "active": true
+   }
+  },
+  {
+   "event_id": "s06_gating-012",
+   "type": "CHANGE_PROPOSE",
+   "tick": 234,
+   "payload": {
+    "change_id": "CH-LIB",
+    "proposer": "lata",
+    "ci_ids": [
+     "ci-lib"
+    ],
+    "window": {
+     "start": 234,
+     "end": 334
+    },
+    "runbook_ids": [
+     "rb-lib"
+    ]
+   }
+  },
+  {
+   "event_id": "s06_gating-013",
+   "type": "APPROVE",
+   "tick": 234,
+   "payload": {
+    "change_id": "CH-LIB",
+    "approver": "esha",
+    "content_hash": "46ddd117c46b6542"
+   }
+  },
+  {
+   "event_id": "s06_gating-014",
+   "type": "CHANGE_PROPOSE",
+   "tick": 234,
+   "payload": {
+    "change_id": "CH-APP",
+    "proposer": "lata",
+    "ci_ids": [
+     "ci-app"
+    ],
+    "window": {
+     "start": 234,
+     "end": 334
+    },
+    "runbook_ids": [
+     "rb-app"
+    ]
+   }
+  },
+  {
+   "event_id": "s06_gating-015",
+   "type": "APPROVE",
+   "tick": 234,
+   "payload": {
+    "change_id": "CH-APP",
+    "approver": "esha",
+    "content_hash": "c4141bb4a86fbb07"
+   }
+  },
+  {
+   "event_id": "s06_gating-016",
+   "type": "CHANGE_PROPOSE",
+   "tick": 234,
+   "payload": {
+    "change_id": "CH-RET",
+    "proposer": "lata",
+    "ci_ids": [
+     "ci-ret"
+    ],
+    "window": {
+     "start": 234,
+     "end": 334
+    },
+    "runbook_ids": [
+     "rb-lib"
+    ]
+   }
+  },
+  {
+   "event_id": "s06_gating-017",
+   "type": "APPROVE",
+   "tick": 234,
+   "payload": {
+    "change_id": "CH-RET",
+    "approver": "esha",
+    "content_hash": "78a53f69bcab4766"
+   }
+  },
+  {
+   "event_id": "s06_gating-018",
+   "type": "CHANGE_PROPOSE",
+   "tick": 234,
+   "payload": {
+    "change_id": "CH-FRZ",
+    "proposer": "lata",
+    "ci_ids": [
+     "ci-frz"
+    ],
+    "window": {
+     "start": 234,
+     "end": 334
+    },
+    "runbook_ids": [
+     "rb-lib"
+    ]
+   }
+  },
+  {
+   "event_id": "s06_gating-019",
+   "type": "APPROVE",
+   "tick": 234,
+   "payload": {
+    "change_id": "CH-FRZ",
+    "approver": "esha",
+    "content_hash": "39d11702126babce"
+   }
+  },
+  {
+   "event_id": "s06_gating-020",
+   "type": "CHANGE_PROPOSE",
+   "tick": 234,
+   "payload": {
+    "change_id": "CH-WIN",
+    "proposer": "lata",
+    "ci_ids": [
+     "ci-win"
+    ],
+    "window": {
+     "start": 248,
+     "end": 252
+    },
+    "runbook_ids": [
+     "rb-lib"
+    ]
+   }
+  },
+  {
+   "event_id": "s06_gating-021",
+   "type": "APPROVE",
+   "tick": 234,
+   "payload": {
+    "change_id": "CH-WIN",
+    "approver": "esha",
+    "content_hash": "bb3c6fd281ccd639"
+   }
+  },
+  {
+   "event_id": "s06_gating-022",
+   "type": "CHANGE_PROPOSE",
+   "tick": 234,
+   "payload": {
+    "change_id": "CH-LATE",
+    "proposer": "lata",
+    "ci_ids": [
+     "ci-late"
+    ],
+    "window": {
+     "start": 248,
+     "end": 250
+    },
+    "runbook_ids": [
+     "rb-lib"
+    ]
+   }
+  },
+  {
+   "event_id": "s06_gating-023",
+   "type": "APPROVE",
+   "tick": 234,
+   "payload": {
+    "change_id": "CH-LATE",
+    "approver": "esha",
+    "content_hash": "c6246add2afa2b21"
+   }
+  },
+  {
+   "event_id": "s06_gating-024",
+   "type": "FREEZE",
+   "tick": 234,
+   "payload": {
+    "from_tick": 244,
+    "to_tick": 246
+   }
+  },
+  {
+   "event_id": "s06_gating-025",
+   "type": "EXECUTE",
+   "tick": 235,
+   "payload": {
+    "change_id": "CH-LIB",
+    "requester": "lata"
+   }
+  },
+  {
+   "event_id": "s06_gating-026",
+   "type": "EXECUTE",
+   "tick": 235,
+   "payload": {
+    "change_id": "CH-APP",
+    "requester": "lata"
+   }
+  },
+  {
+   "event_id": "s06_gating-027",
+   "type": "COMPLETE",
+   "tick": 235,
+   "payload": {
+    "change_id": "CH-LIB",
+    "actor": "lata",
+    "outcome": "SUCCESS"
+   }
+  },
+  {
+   "event_id": "s06_gating-028",
+   "type": "EXECUTE",
+   "tick": 235,
+   "payload": {
+    "change_id": "CH-APP",
+    "requester": "lata"
+   }
+  },
+  {
+   "event_id": "s06_gating-029",
+   "type": "RUNBOOK_PUBLISH",
+   "tick": 239,
+   "payload": {
+    "runbook_id": "rb-lib",
+    "ci_type": "lib",
+    "status": "RETIRED"
+   }
+  },
+  {
+   "event_id": "s06_gating-030",
+   "type": "EXECUTE",
+   "tick": 239,
+   "payload": {
+    "change_id": "CH-RET",
+    "requester": "lata"
+   }
+  },
+  {
+   "event_id": "s06_gating-031",
+   "type": "RUNBOOK_PUBLISH",
+   "tick": 239,
+   "payload": {
+    "runbook_id": "rb-lib",
+    "ci_type": "lib",
+    "status": "ACTIVE"
+   }
+  },
+  {
+   "event_id": "s06_gating-032",
+   "type": "EXECUTE",
+   "tick": 245,
+   "payload": {
+    "change_id": "CH-WIN",
+    "requester": "lata"
+   }
+  },
+  {
+   "event_id": "s06_gating-033",
+   "type": "EXECUTE",
+   "tick": 246,
+   "payload": {
+    "change_id": "CH-FRZ",
+    "requester": "lata"
+   }
+  },
+  {
+   "event_id": "s06_gating-034",
+   "type": "EXECUTE",
+   "tick": 247,
+   "payload": {
+    "change_id": "CH-FRZ",
+    "requester": "lata"
+   }
+  },
+  {
+   "event_id": "s06_gating-035",
+   "type": "EXECUTE",
+   "tick": 251,
+   "payload": {
+    "change_id": "CH-LATE",
+    "requester": "lata"
+   }
+  },
+  {
+   "event_id": "s06_gating-036",
+   "type": "EXECUTE",
+   "tick": 252,
+   "payload": {
+    "change_id": "CH-WIN",
+    "requester": "lata"
+   }
+  }
+ ]
+}

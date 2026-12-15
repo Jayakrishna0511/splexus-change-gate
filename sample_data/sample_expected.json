@@ -1,0 +1,497 @@
+{
+ "note": "Expected results for s01 to s03 only. s04 to s07 are intentionally not given.",
+ "expected": {
+  "s01_lifecycle": {
+   "results": [
+    {
+     "event_id": "s01_lifecycle-001",
+     "accepted": true,
+     "code": "OK"
+    },
+    {
+     "event_id": "s01_lifecycle-002",
+     "accepted": true,
+     "code": "OK"
+    },
+    {
+     "event_id": "s01_lifecycle-003",
+     "accepted": true,
+     "code": "OK"
+    },
+    {
+     "event_id": "s01_lifecycle-004",
+     "accepted": true,
+     "code": "OK"
+    },
+    {
+     "event_id": "s01_lifecycle-005",
+     "accepted": true,
+     "code": "OK"
+    },
+    {
+     "event_id": "s01_lifecycle-006",
+     "accepted": true,
+     "code": "OK"
+    },
+    {
+     "event_id": "s01_lifecycle-007",
+     "accepted": true,
+     "code": "OK"
+    },
+    {
+     "event_id": "s01_lifecycle-008",
+     "accepted": false,
+     "code": "NEEDS_APPROVAL"
+    },
+    {
+     "event_id": "s01_lifecycle-009",
+     "accepted": false,
+     "code": "SELF_APPROVAL"
+    },
+    {
+     "event_id": "s01_lifecycle-010",
+     "accepted": true,
+     "code": "OK"
+    },
+    {
+     "event_id": "s01_lifecycle-011",
+     "accepted": false,
+     "code": "OUTSIDE_WINDOW"
+    },
+    {
+     "event_id": "s01_lifecycle-012",
+     "accepted": true,
+     "code": "OK"
+    },
+    {
+     "event_id": "s01_lifecycle-013",
+     "accepted": false,
+     "code": "BAD_STATE"
+    },
+    {
+     "event_id": "s01_lifecycle-014",
+     "accepted": false,
+     "code": "FORBIDDEN"
+    },
+    {
+     "event_id": "s01_lifecycle-015",
+     "accepted": true,
+     "code": "OK"
+    },
+    {
+     "event_id": "s01_lifecycle-016",
+     "accepted": false,
+     "code": "BAD_STATE"
+    }
+   ],
+   "final_views": {
+    "CH-1": {
+     "change_id": "CH-1",
+     "state": "CLOSED_SUCCESS",
+     "tier": "L1",
+     "blast_radius": [
+      "ci-catalog",
+      "ci-mailer"
+     ],
+     "content_hash": "1e843a33c4e531ae",
+     "valid_approvers": [
+      "jai"
+     ],
+     "executor": "farhan"
+    }
+   }
+  },
+  "s02_tiers": {
+   "results": [
+    {
+     "event_id": "s02_tiers-001",
+     "accepted": true,
+     "code": "OK"
+    },
+    {
+     "event_id": "s02_tiers-002",
+     "accepted": true,
+     "code": "OK"
+    },
+    {
+     "event_id": "s02_tiers-003",
+     "accepted": true,
+     "code": "OK"
+    },
+    {
+     "event_id": "s02_tiers-004",
+     "accepted": true,
+     "code": "OK"
+    },
+    {
+     "event_id": "s02_tiers-005",
+     "accepted": true,
+     "code": "OK"
+    },
+    {
+     "event_id": "s02_tiers-006",
+     "accepted": true,
+     "code": "OK"
+    },
+    {
+     "event_id": "s02_tiers-007",
+     "accepted": true,
+     "code": "OK"
+    },
+    {
+     "event_id": "s02_tiers-008",
+     "accepted": true,
+     "code": "OK"
+    },
+    {
+     "event_id": "s02_tiers-009",
+     "accepted": true,
+     "code": "OK"
+    },
+    {
+     "event_id": "s02_tiers-010",
+     "accepted": true,
+     "code": "OK"
+    },
+    {
+     "event_id": "s02_tiers-011",
+     "accepted": true,
+     "code": "OK"
+    },
+    {
+     "event_id": "s02_tiers-012",
+     "accepted": true,
+     "code": "OK"
+    },
+    {
+     "event_id": "s02_tiers-013",
+     "accepted": true,
+     "code": "OK"
+    },
+    {
+     "event_id": "s02_tiers-014",
+     "accepted": true,
+     "code": "OK"
+    },
+    {
+     "event_id": "s02_tiers-015",
+     "accepted": true,
+     "code": "OK"
+    },
+    {
+     "event_id": "s02_tiers-016",
+     "accepted": true,
+     "code": "OK"
+    },
+    {
+     "event_id": "s02_tiers-017",
+     "accepted": true,
+     "code": "OK"
+    },
+    {
+     "event_id": "s02_tiers-018",
+     "accepted": true,
+     "code": "OK"
+    },
+    {
+     "event_id": "s02_tiers-019",
+     "accepted": true,
+     "code": "OK"
+    },
+    {
+     "event_id": "s02_tiers-020",
+     "accepted": true,
+     "code": "OK"
+    },
+    {
+     "event_id": "s02_tiers-021",
+     "accepted": true,
+     "code": "OK"
+    },
+    {
+     "event_id": "s02_tiers-022",
+     "accepted": true,
+     "code": "OK"
+    },
+    {
+     "event_id": "s02_tiers-023",
+     "accepted": true,
+     "code": "OK"
+    },
+    {
+     "event_id": "s02_tiers-024",
+     "accepted": true,
+     "code": "OK"
+    },
+    {
+     "event_id": "s02_tiers-025",
+     "accepted": true,
+     "code": "OK"
+    },
+    {
+     "event_id": "s02_tiers-026",
+     "accepted": true,
+     "code": "OK"
+    },
+    {
+     "event_id": "s02_tiers-027",
+     "accepted": true,
+     "code": "OK"
+    },
+    {
+     "event_id": "s02_tiers-028",
+     "accepted": true,
+     "code": "OK"
+    },
+    {
+     "event_id": "s02_tiers-029",
+     "accepted": true,
+     "code": "OK"
+    },
+    {
+     "event_id": "s02_tiers-030",
+     "accepted": true,
+     "code": "OK"
+    },
+    {
+     "event_id": "s02_tiers-031",
+     "accepted": false,
+     "code": "NEEDS_APPROVAL"
+    },
+    {
+     "event_id": "s02_tiers-032",
+     "accepted": true,
+     "code": "OK"
+    },
+    {
+     "event_id": "s02_tiers-033",
+     "accepted": true,
+     "code": "OK"
+    },
+    {
+     "event_id": "s02_tiers-034",
+     "accepted": true,
+     "code": "OK"
+    },
+    {
+     "event_id": "s02_tiers-035",
+     "accepted": false,
+     "code": "NEEDS_APPROVAL"
+    },
+    {
+     "event_id": "s02_tiers-036",
+     "accepted": true,
+     "code": "OK"
+    },
+    {
+     "event_id": "s02_tiers-037",
+     "accepted": false,
+     "code": "NEEDS_APPROVAL"
+    }
+   ],
+   "final_views": {
+    "CH-CHAIN": {
+     "change_id": "CH-CHAIN",
+     "state": "PROPOSED",
+     "tier": "L2",
+     "blast_radius": [
+      "ci-auth",
+      "ci-billing",
+      "ci-cache",
+      "ci-catalog",
+      "ci-mailer",
+      "ci-search"
+     ],
+     "content_hash": "a33fa1684d7f7149",
+     "valid_approvers": [
+      "bharat"
+     ],
+     "executor": null
+    },
+    "CH-CORE": {
+     "change_id": "CH-CORE",
+     "state": "PROPOSED",
+     "tier": "L3",
+     "blast_radius": [
+      "ci-auth",
+      "ci-billing",
+      "ci-cache",
+      "ci-catalog",
+      "ci-core",
+      "ci-mailer",
+      "ci-search"
+     ],
+     "content_hash": "23e9dde4333e704f",
+     "valid_approvers": [
+      "bharat"
+     ],
+     "executor": null
+    },
+    "CH-GROW": {
+     "change_id": "CH-GROW",
+     "state": "IMPLEMENTING",
+     "tier": "L2",
+     "blast_radius": [
+      "ci-edge",
+      "ci-new0",
+      "ci-new1",
+      "ci-new2"
+     ],
+     "content_hash": "5fbe2b89f2e67a61",
+     "valid_approvers": [
+      "asha",
+      "bharat"
+     ],
+     "executor": "dev"
+    },
+    "CH-LEAF": {
+     "change_id": "CH-LEAF",
+     "state": "PROPOSED",
+     "tier": "L1",
+     "blast_radius": [
+      "ci-cache"
+     ],
+     "content_hash": "e8066983904be035",
+     "valid_approvers": [],
+     "executor": null
+    }
+   }
+  },
+  "s03_matching": {
+   "results": [
+    {
+     "event_id": "s03_matching-001",
+     "accepted": true,
+     "code": "OK"
+    },
+    {
+     "event_id": "s03_matching-002",
+     "accepted": true,
+     "code": "OK"
+    },
+    {
+     "event_id": "s03_matching-003",
+     "accepted": true,
+     "code": "OK"
+    },
+    {
+     "event_id": "s03_matching-004",
+     "accepted": true,
+     "code": "OK"
+    },
+    {
+     "event_id": "s03_matching-005",
+     "accepted": true,
+     "code": "OK"
+    },
+    {
+     "event_id": "s03_matching-006",
+     "accepted": true,
+     "code": "OK"
+    },
+    {
+     "event_id": "s03_matching-007",
+     "accepted": true,
+     "code": "OK"
+    },
+    {
+     "event_id": "s03_matching-008",
+     "accepted": true,
+     "code": "OK"
+    },
+    {
+     "event_id": "s03_matching-009",
+     "accepted": true,
+     "code": "OK"
+    },
+    {
+     "event_id": "s03_matching-010",
+     "accepted": true,
+     "code": "OK"
+    },
+    {
+     "event_id": "s03_matching-011",
+     "accepted": false,
+     "code": "NEEDS_APPROVAL"
+    },
+    {
+     "event_id": "s03_matching-012",
+     "accepted": true,
+     "code": "OK"
+    },
+    {
+     "event_id": "s03_matching-013",
+     "accepted": true,
+     "code": "OK"
+    },
+    {
+     "event_id": "s03_matching-014",
+     "accepted": true,
+     "code": "OK"
+    },
+    {
+     "event_id": "s03_matching-015",
+     "accepted": true,
+     "code": "OK"
+    },
+    {
+     "event_id": "s03_matching-016",
+     "accepted": true,
+     "code": "OK"
+    },
+    {
+     "event_id": "s03_matching-017",
+     "accepted": true,
+     "code": "OK"
+    },
+    {
+     "event_id": "s03_matching-018",
+     "accepted": false,
+     "code": "NEEDS_APPROVAL"
+    },
+    {
+     "event_id": "s03_matching-019",
+     "accepted": true,
+     "code": "OK"
+    },
+    {
+     "event_id": "s03_matching-020",
+     "accepted": true,
+     "code": "OK"
+    }
+   ],
+   "final_views": {
+    "CH-L2": {
+     "change_id": "CH-L2",
+     "state": "IMPLEMENTING",
+     "tier": "L2",
+     "blast_radius": [
+      "ci-mailer"
+     ],
+     "content_hash": "75a816475058c91f",
+     "valid_approvers": [
+      "bharat",
+      "lata"
+     ],
+     "executor": "gita"
+    },
+    "CH-L3": {
+     "change_id": "CH-L3",
+     "state": "IMPLEMENTING",
+     "tier": "L3",
+     "blast_radius": [
+      "ci-gateway"
+     ],
+     "content_hash": "c72f07247520b79a",
+     "valid_approvers": [
+      "bharat",
+      "chitra",
+      "dev",
+      "lata"
+     ],
+     "executor": "gita"
+    }
+   }
+  }
+ }
+}

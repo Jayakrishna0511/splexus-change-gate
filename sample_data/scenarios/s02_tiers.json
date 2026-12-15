@@ -1,0 +1,420 @@
+{
+ "name": "s02_tiers",
+ "events": [
+  {
+   "event_id": "s02_tiers-001",
+   "type": "CI_UPSERT",
+   "tick": 298,
+   "payload": {
+    "ci_id": "ci-cache",
+    "type": "svc",
+    "criticality": 1,
+    "team": "team-app"
+   }
+  },
+  {
+   "event_id": "s02_tiers-002",
+   "type": "CI_UPSERT",
+   "tick": 298,
+   "payload": {
+    "ci_id": "ci-auth",
+    "type": "svc",
+    "criticality": 1,
+    "team": "team-app"
+   }
+  },
+  {
+   "event_id": "s02_tiers-003",
+   "type": "CI_UPSERT",
+   "tick": 298,
+   "payload": {
+    "ci_id": "ci-search",
+    "type": "svc",
+    "criticality": 1,
+    "team": "team-app"
+   }
+  },
+  {
+   "event_id": "s02_tiers-004",
+   "type": "CI_UPSERT",
+   "tick": 298,
+   "payload": {
+    "ci_id": "ci-billing",
+    "type": "svc",
+    "criticality": 1,
+    "team": "team-app"
+   }
+  },
+  {
+   "event_id": "s02_tiers-005",
+   "type": "CI_UPSERT",
+   "tick": 298,
+   "payload": {
+    "ci_id": "ci-mailer",
+    "type": "svc",
+    "criticality": 1,
+    "team": "team-app"
+   }
+  },
+  {
+   "event_id": "s02_tiers-006",
+   "type": "CI_UPSERT",
+   "tick": 298,
+   "payload": {
+    "ci_id": "ci-catalog",
+    "type": "svc",
+    "criticality": 1,
+    "team": "team-app"
+   }
+  },
+  {
+   "event_id": "s02_tiers-007",
+   "type": "CI_UPSERT",
+   "tick": 298,
+   "payload": {
+    "ci_id": "ci-core",
+    "type": "db",
+    "criticality": 3,
+    "team": "team-data"
+   }
+  },
+  {
+   "event_id": "s02_tiers-008",
+   "type": "CI_UPSERT",
+   "tick": 298,
+   "payload": {
+    "ci_id": "ci-edge",
+    "type": "svc",
+    "criticality": 1,
+    "team": "team-app"
+   }
+  },
+  {
+   "event_id": "s02_tiers-009",
+   "type": "CI_UPSERT",
+   "tick": 298,
+   "payload": {
+    "ci_id": "ci-new0",
+    "type": "svc",
+    "criticality": 1,
+    "team": "team-app"
+   }
+  },
+  {
+   "event_id": "s02_tiers-010",
+   "type": "CI_UPSERT",
+   "tick": 298,
+   "payload": {
+    "ci_id": "ci-new1",
+    "type": "svc",
+    "criticality": 1,
+    "team": "team-app"
+   }
+  },
+  {
+   "event_id": "s02_tiers-011",
+   "type": "CI_UPSERT",
+   "tick": 298,
+   "payload": {
+    "ci_id": "ci-new2",
+    "type": "svc",
+    "criticality": 1,
+    "team": "team-app"
+   }
+  },
+  {
+   "event_id": "s02_tiers-012",
+   "type": "DEPENDS_ON",
+   "tick": 298,
+   "payload": {
+    "ci_id": "ci-cache",
+    "depends_on_ci_id": "ci-auth"
+   }
+  },
+  {
+   "event_id": "s02_tiers-013",
+   "type": "DEPENDS_ON",
+   "tick": 298,
+   "payload": {
+    "ci_id": "ci-auth",
+    "depends_on_ci_id": "ci-search"
+   }
+  },
+  {
+   "event_id": "s02_tiers-014",
+   "type": "DEPENDS_ON",
+   "tick": 298,
+   "payload": {
+    "ci_id": "ci-search",
+    "depends_on_ci_id": "ci-billing"
+   }
+  },
+  {
+   "event_id": "s02_tiers-015",
+   "type": "DEPENDS_ON",
+   "tick": 298,
+   "payload": {
+    "ci_id": "ci-billing",
+    "depends_on_ci_id": "ci-mailer"
+   }
+  },
+  {
+   "event_id": "s02_tiers-016",
+   "type": "DEPENDS_ON",
+   "tick": 298,
+   "payload": {
+    "ci_id": "ci-mailer",
+    "depends_on_ci_id": "ci-catalog"
+   }
+  },
+  {
+   "event_id": "s02_tiers-017",
+   "type": "DEPENDS_ON",
+   "tick": 298,
+   "payload": {
+    "ci_id": "ci-catalog",
+    "depends_on_ci_id": "ci-core"
+   }
+  },
+  {
+   "event_id": "s02_tiers-018",
+   "type": "RUNBOOK_PUBLISH",
+   "tick": 298,
+   "payload": {
+    "runbook_id": "rb-svc",
+    "ci_type": "svc",
+    "status": "ACTIVE"
+   }
+  },
+  {
+   "event_id": "s02_tiers-019",
+   "type": "RUNBOOK_PUBLISH",
+   "tick": 298,
+   "payload": {
+    "runbook_id": "rb-db",
+    "ci_type": "db",
+    "status": "ACTIVE"
+   }
+  },
+  {
+   "event_id": "s02_tiers-020",
+   "type": "USER_SET",
+   "tick": 298,
+   "payload": {
+    "user_id": "dev",
+    "roles": [
+     "ENGINEER"
+    ],
+    "team": "team-app",
+    "active": true
+   }
+  },
+  {
+   "event_id": "s02_tiers-021",
+   "type": "USER_SET",
+   "tick": 298,
+   "payload": {
+    "user_id": "bharat",
+    "roles": [
+     "MANAGER"
+    ],
+    "team": "team-gov",
+    "active": true
+   }
+  },
+  {
+   "event_id": "s02_tiers-022",
+   "type": "USER_SET",
+   "tick": 298,
+   "payload": {
+    "user_id": "asha",
+    "roles": [
+     "CAB_MEMBER"
+    ],
+    "team": "team-gov",
+    "active": true
+   }
+  },
+  {
+   "event_id": "s02_tiers-023",
+   "type": "CHANGE_PROPOSE",
+   "tick": 301,
+   "payload": {
+    "change_id": "CH-LEAF",
+    "proposer": "dev",
+    "ci_ids": [
+     "ci-cache"
+    ],
+    "window": {
+     "start": 301,
+     "end": 501
+    },
+    "runbook_ids": [
+     "rb-svc"
+    ]
+   }
+  },
+  {
+   "event_id": "s02_tiers-024",
+   "type": "CHANGE_PROPOSE",
+   "tick": 301,
+   "payload": {
+    "change_id": "CH-CHAIN",
+    "proposer": "dev",
+    "ci_ids": [
+     "ci-catalog"
+    ],
+    "window": {
+     "start": 301,
+     "end": 501
+    },
+    "runbook_ids": [
+     "rb-svc"
+    ]
+   }
+  },
+  {
+   "event_id": "s02_tiers-025",
+   "type": "CHANGE_PROPOSE",
+   "tick": 301,
+   "payload": {
+    "change_id": "CH-CORE",
+    "proposer": "dev",
+    "ci_ids": [
+     "ci-core"
+    ],
+    "window": {
+     "start": 301,
+     "end": 501
+    },
+    "runbook_ids": [
+     "rb-svc",
+     "rb-db"
+    ],
+    "claimed_risk": "LOW"
+   }
+  },
+  {
+   "event_id": "s02_tiers-026",
+   "type": "CHANGE_PROPOSE",
+   "tick": 301,
+   "payload": {
+    "change_id": "CH-GROW",
+    "proposer": "dev",
+    "ci_ids": [
+     "ci-edge"
+    ],
+    "window": {
+     "start": 301,
+     "end": 501
+    },
+    "runbook_ids": [
+     "rb-svc"
+    ]
+   }
+  },
+  {
+   "event_id": "s02_tiers-027",
+   "type": "APPROVE",
+   "tick": 301,
+   "payload": {
+    "change_id": "CH-GROW",
+    "approver": "bharat",
+    "content_hash": "5fbe2b89f2e67a61"
+   }
+  },
+  {
+   "event_id": "s02_tiers-028",
+   "type": "DEPENDS_ON",
+   "tick": 301,
+   "payload": {
+    "ci_id": "ci-new0",
+    "depends_on_ci_id": "ci-edge"
+   }
+  },
+  {
+   "event_id": "s02_tiers-029",
+   "type": "DEPENDS_ON",
+   "tick": 301,
+   "payload": {
+    "ci_id": "ci-new1",
+    "depends_on_ci_id": "ci-edge"
+   }
+  },
+  {
+   "event_id": "s02_tiers-030",
+   "type": "DEPENDS_ON",
+   "tick": 301,
+   "payload": {
+    "ci_id": "ci-new2",
+    "depends_on_ci_id": "ci-edge"
+   }
+  },
+  {
+   "event_id": "s02_tiers-031",
+   "type": "EXECUTE",
+   "tick": 301,
+   "payload": {
+    "change_id": "CH-GROW",
+    "requester": "dev"
+   }
+  },
+  {
+   "event_id": "s02_tiers-032",
+   "type": "APPROVE",
+   "tick": 301,
+   "payload": {
+    "change_id": "CH-GROW",
+    "approver": "asha",
+    "content_hash": "5fbe2b89f2e67a61"
+   }
+  },
+  {
+   "event_id": "s02_tiers-033",
+   "type": "EXECUTE",
+   "tick": 301,
+   "payload": {
+    "change_id": "CH-GROW",
+    "requester": "dev"
+   }
+  },
+  {
+   "event_id": "s02_tiers-034",
+   "type": "APPROVE",
+   "tick": 301,
+   "payload": {
+    "change_id": "CH-CORE",
+    "approver": "bharat",
+    "content_hash": "23e9dde4333e704f"
+   }
+  },
+  {
+   "event_id": "s02_tiers-035",
+   "type": "EXECUTE",
+   "tick": 301,
+   "payload": {
+    "change_id": "CH-CORE",
+    "requester": "dev"
+   }
+  },
+  {
+   "event_id": "s02_tiers-036",
+   "type": "APPROVE",
+   "tick": 301,
+   "payload": {
+    "change_id": "CH-CHAIN",
+    "approver": "bharat",
+    "content_hash": "a33fa1684d7f7149"
+   }
+  },
+  {
+   "event_id": "s02_tiers-037",
+   "type": "EXECUTE",
+   "tick": 301,
+   "payload": {
+    "change_id": "CH-CHAIN",
+    "requester": "dev"
+   }
+  }
+ ]
+}

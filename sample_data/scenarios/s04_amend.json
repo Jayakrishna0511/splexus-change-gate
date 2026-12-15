@@ -1,0 +1,282 @@
+{
+ "name": "s04_amend",
+ "events": [
+  {
+   "event_id": "s04_amend-001",
+   "type": "CI_UPSERT",
+   "tick": 205,
+   "payload": {
+    "ci_id": "ci-gateway",
+    "type": "vm",
+    "criticality": 1,
+    "team": "team-ops"
+   }
+  },
+  {
+   "event_id": "s04_amend-002",
+   "type": "CI_UPSERT",
+   "tick": 205,
+   "payload": {
+    "ci_id": "ci-queue",
+    "type": "vm",
+    "criticality": 1,
+    "team": "team-ops"
+   }
+  },
+  {
+   "event_id": "s04_amend-003",
+   "type": "CI_UPSERT",
+   "tick": 205,
+   "payload": {
+    "ci_id": "ci-catalog",
+    "type": "vm",
+    "criticality": 1,
+    "team": "team-ops"
+   }
+  },
+  {
+   "event_id": "s04_amend-004",
+   "type": "CI_UPSERT",
+   "tick": 205,
+   "payload": {
+    "ci_id": "ci-mailer",
+    "type": "vm",
+    "criticality": 1,
+    "team": "team-ops"
+   }
+  },
+  {
+   "event_id": "s04_amend-005",
+   "type": "RUNBOOK_PUBLISH",
+   "tick": 205,
+   "payload": {
+    "runbook_id": "rb-vm",
+    "ci_type": "vm",
+    "status": "ACTIVE"
+   }
+  },
+  {
+   "event_id": "s04_amend-006",
+   "type": "USER_SET",
+   "tick": 205,
+   "payload": {
+    "user_id": "farhan",
+    "roles": [
+     "ENGINEER"
+    ],
+    "team": "team-ops",
+    "active": true
+   }
+  },
+  {
+   "event_id": "s04_amend-007",
+   "type": "USER_SET",
+   "tick": 205,
+   "payload": {
+    "user_id": "bharat",
+    "roles": [
+     "MANAGER"
+    ],
+    "team": "team-gov",
+    "active": true
+   }
+  },
+  {
+   "event_id": "s04_amend-008",
+   "type": "USER_SET",
+   "tick": 205,
+   "payload": {
+    "user_id": "kiran",
+    "roles": [
+     "ENGINEER",
+     "MANAGER"
+    ],
+    "team": "team-gov",
+    "active": true
+   }
+  },
+  {
+   "event_id": "s04_amend-009",
+   "type": "CHANGE_PROPOSE",
+   "tick": 209,
+   "payload": {
+    "change_id": "CH-A",
+    "proposer": "farhan",
+    "ci_ids": [
+     "ci-gateway",
+     "ci-queue"
+    ],
+    "window": {
+     "start": 209,
+     "end": 269
+    },
+    "runbook_ids": [
+     "rb-vm"
+    ]
+   }
+  },
+  {
+   "event_id": "s04_amend-010",
+   "type": "APPROVE",
+   "tick": 209,
+   "payload": {
+    "change_id": "CH-A",
+    "approver": "bharat",
+    "content_hash": "65e923a804f7bf1f"
+   }
+  },
+  {
+   "event_id": "s04_amend-011",
+   "type": "CHANGE_AMEND",
+   "tick": 209,
+   "payload": {
+    "change_id": "CH-A",
+    "actor": "farhan",
+    "ci_ids": [
+     "ci-queue",
+     "ci-gateway"
+    ],
+    "runbook_ids": [
+     "rb-vm"
+    ]
+   }
+  },
+  {
+   "event_id": "s04_amend-012",
+   "type": "EXECUTE",
+   "tick": 209,
+   "payload": {
+    "change_id": "CH-A",
+    "requester": "farhan"
+   }
+  },
+  {
+   "event_id": "s04_amend-013",
+   "type": "CHANGE_PROPOSE",
+   "tick": 209,
+   "payload": {
+    "change_id": "CH-B",
+    "proposer": "farhan",
+    "ci_ids": [
+     "ci-catalog"
+    ],
+    "window": {
+     "start": 209,
+     "end": 269
+    },
+    "runbook_ids": [
+     "rb-vm"
+    ]
+   }
+  },
+  {
+   "event_id": "s04_amend-014",
+   "type": "APPROVE",
+   "tick": 209,
+   "payload": {
+    "change_id": "CH-B",
+    "approver": "bharat",
+    "content_hash": "df146af2861080ba"
+   }
+  },
+  {
+   "event_id": "s04_amend-015",
+   "type": "CHANGE_AMEND",
+   "tick": 209,
+   "payload": {
+    "change_id": "CH-B",
+    "actor": "kiran",
+    "window": {
+     "start": 209,
+     "end": 274
+    }
+   }
+  },
+  {
+   "event_id": "s04_amend-016",
+   "type": "CHANGE_AMEND",
+   "tick": 209,
+   "payload": {
+    "change_id": "CH-B",
+    "actor": "farhan",
+    "window": {
+     "start": 209,
+     "end": 274
+    }
+   }
+  },
+  {
+   "event_id": "s04_amend-017",
+   "type": "EXECUTE",
+   "tick": 209,
+   "payload": {
+    "change_id": "CH-B",
+    "requester": "farhan"
+   }
+  },
+  {
+   "event_id": "s04_amend-018",
+   "type": "APPROVE",
+   "tick": 209,
+   "payload": {
+    "change_id": "CH-B",
+    "approver": "bharat",
+    "content_hash": "df146af2861080ba"
+   }
+  },
+  {
+   "event_id": "s04_amend-019",
+   "type": "APPROVE",
+   "tick": 209,
+   "payload": {
+    "change_id": "CH-B",
+    "approver": "bharat",
+    "content_hash": "8ed5c1b02180d7f3"
+   }
+  },
+  {
+   "event_id": "s04_amend-020",
+   "type": "APPROVE",
+   "tick": 209,
+   "payload": {
+    "change_id": "CH-B",
+    "approver": "bharat",
+    "content_hash": "8ed5c1b02180d7f3"
+   }
+  },
+  {
+   "event_id": "s04_amend-021",
+   "type": "CHANGE_AMEND",
+   "tick": 209,
+   "payload": {
+    "change_id": "CH-B",
+    "actor": "farhan",
+    "ci_ids": [
+     "ci-nope"
+    ]
+   }
+  },
+  {
+   "event_id": "s04_amend-022",
+   "type": "EXECUTE",
+   "tick": 209,
+   "payload": {
+    "change_id": "CH-B",
+    "requester": "farhan"
+   }
+  },
+  {
+   "event_id": "s04_amend-023",
+   "type": "CHANGE_AMEND",
+   "tick": 209,
+   "payload": {
+    "change_id": "CH-B",
+    "actor": "farhan",
+    "window": {
+     "start": 209,
+     "end": 278
+    }
+   }
+  }
+ ]
+}

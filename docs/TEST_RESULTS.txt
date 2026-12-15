@@ -1,0 +1,125 @@
+== Change Gate test results (2026-12-15 07:48 UTC, Python 3.11.9)
+
+== 1. Main suite (app/)
+test_check_order (test_approvals.RecordApprovalTests.test_check_order) ... ok
+test_hash_matches_contract_definition (test_approvals.RecordApprovalTests.test_hash_matches_contract_definition) ... ok
+test_inactive_approver_is_not_approver (test_approvals.RecordApprovalTests.test_inactive_approver_is_not_approver) ... ok
+test_revoke (test_approvals.RecordApprovalTests.test_revoke) ... ok
+test_l3_needs_three_people (test_approvals.SlotAssignmentTests.test_l3_needs_three_people) ... ok
+test_one_approver_fills_at_most_one_slot (test_approvals.SlotAssignmentTests.test_one_approver_fills_at_most_one_slot) ... ok
+test_optimal_regardless_of_arrival_order (test_approvals.SlotAssignmentTests.test_optimal_regardless_of_arrival_order) ... ok
+test_l3_discards_votes_from_proposers_team (test_approvals.TeamRuleTests.test_l3_discards_votes_from_proposers_team) ... ok
+test_recorded_team_is_used_not_current_team (test_approvals.TeamRuleTests.test_recorded_team_is_used_not_current_team) ... ok
+test_team_rule_only_applies_to_l3 (test_approvals.TeamRuleTests.test_team_rule_only_applies_to_l3) ... ok
+test_1_amend_away_and_back_revives_approval (test_approvals.ValidityAtExecuteTests.test_1_amend_away_and_back_revives_approval) ... ok
+test_1_amend_without_content_change_keeps_approval (test_approvals.ValidityAtExecuteTests.test_1_amend_without_content_change_keeps_approval) ... ok
+test_1_content_change_voids_approval (test_approvals.ValidityAtExecuteTests.test_1_content_change_voids_approval) ... ok
+test_2_exactly_20_ticks_still_counts (test_approvals.ValidityAtExecuteTests.test_2_exactly_20_ticks_still_counts) ... ok
+test_2_older_than_20_ticks_expires (test_approvals.ValidityAtExecuteTests.test_2_older_than_20_ticks_expires) ... ok
+test_3_deactivation_after_approval_voids_it_even_if_reactivated (test_approvals.ValidityAtExecuteTests.test_3_deactivation_after_approval_voids_it_even_if_reactivated) ... ok
+test_3_deactivation_before_approval_does_not_matter (test_approvals.ValidityAtExecuteTests.test_3_deactivation_before_approval_does_not_matter) ... ok
+test_3_setting_inactive_user_inactive_again_is_not_a_deactivation (test_approvals.ValidityAtExecuteTests.test_3_setting_inactive_user_inactive_again_is_not_a_deactivation) ... ok
+test_4_revoked_approval_does_not_count (test_approvals.ValidityAtExecuteTests.test_4_revoked_approval_does_not_count) ... ok
+test_read_model_valid_approvers (test_approvals.ValidityAtExecuteTests.test_read_model_valid_approvers) ... ok
+test_roles_are_those_recorded_at_approval_time (test_approvals.ValidityAtExecuteTests.test_roles_are_those_recorded_at_approval_time) ... ok
+test_now_survives_restart (test_durability.RestartTests.test_now_survives_restart) ... ok
+test_replay_memory_survives_restart (test_durability.RestartTests.test_replay_memory_survives_restart) ... ok
+test_restart_at_every_event_boundary_gives_identical_results (test_durability.RestartTests.test_restart_at_every_event_boundary_gives_identical_results)
+Uninterrupted run == run with a restart after event k, for every k. ... ok
+test_torn_last_line_is_dropped (test_durability.RestartTests.test_torn_last_line_is_dropped)
+A crash in the middle of a write must not corrupt the log. ... ok
+test_bad_freeze_window (test_execution.ExecuteTests.test_bad_freeze_window) ... ok
+test_check_order_first_failure_wins (test_execution.ExecuteTests.test_check_order_first_failure_wins) ... ok
+test_conflict_with_overlapping_implementing_change (test_execution.ExecuteTests.test_conflict_with_overlapping_implementing_change) ... ok
+test_freeze_bounds_are_inclusive (test_execution.ExecuteTests.test_freeze_bounds_are_inclusive) ... ok
+test_runbook_retired_after_proposal (test_execution.ExecuteTests.test_runbook_retired_after_proposal) ... ok
+test_success_records_executor_and_state (test_execution.ExecuteTests.test_success_records_executor_and_state) ... ok
+test_window_after_end (test_execution.ExecuteTests.test_window_after_end) ... ok
+test_window_bounds_are_inclusive (test_execution.ExecuteTests.test_window_bounds_are_inclusive) ... ok
+test_cancel (test_execution.LifecycleTests.test_cancel) ... ok
+test_complete (test_execution.LifecycleTests.test_complete) ... ok
+test_inactive_manager_cannot_cancel (test_execution.LifecycleTests.test_inactive_manager_cannot_cancel) ... ok
+test_cycles_terminate (test_graph_and_tier.BlastRadiusTests.test_cycles_terminate) ... ok
+test_dependencies_are_not_included (test_graph_and_tier.BlastRadiusTests.test_dependencies_are_not_included) ... ok
+test_radius_uses_current_graph (test_graph_and_tier.BlastRadiusTests.test_radius_uses_current_graph) ... ok
+test_self_edge_and_unknown_ci_rejected (test_graph_and_tier.BlastRadiusTests.test_self_edge_and_unknown_ci_rejected) ... ok
+test_transitive_dependents_are_included (test_graph_and_tier.BlastRadiusTests.test_transitive_dependents_are_included) ... ok
+test_claimed_risk_is_ignored (test_graph_and_tier.TierTests.test_claimed_risk_is_ignored) ... ok
+test_criticality_anywhere_in_radius_counts (test_graph_and_tier.TierTests.test_criticality_anywhere_in_radius_counts) ... ok
+test_thresholds (test_graph_and_tier.TierTests.test_thresholds) ... ok
+test_tier_is_recomputed_when_graph_grows (test_graph_and_tier.TierTests.test_tier_is_recomputed_when_graph_grows) ... ok
+test_batch_single_get_and_restart (test_http.HttpTests.test_batch_single_get_and_restart) ... ok
+test_empty_batch_and_non_object_item (test_http.HttpTests.test_empty_batch_and_non_object_item) ... ok
+test_invalid_json_body (test_http.HttpTests.test_invalid_json_body) ... ok
+test_not_found (test_http.HttpTests.test_not_found) ... ok
+test_hostile_random_input_never_crashes (test_hygiene.NoSideEffectTests.test_hostile_random_input_never_crashes)
+Fuzz: random garbage must give a result code, never an exception. ... ok
+test_malformed_first_processing_is_remembered (test_hygiene.ReplayMemoryTests.test_malformed_first_processing_is_remembered) ... ok
+test_non_string_event_id_is_malformed_and_not_remembered (test_hygiene.ReplayMemoryTests.test_non_string_event_id_is_malformed_and_not_remembered) ... ok
+test_replay_returns_stored_result_even_if_world_changed (test_hygiene.ReplayMemoryTests.test_replay_returns_stored_result_even_if_world_changed) ... ok
+test_replayed_event_returns_first_result_and_changes_nothing (test_hygiene.ReplayMemoryTests.test_replayed_event_returns_first_result_and_changes_nothing) ... ok
+test_extra_fields_are_ignored (test_hygiene.ValidationTests.test_extra_fields_are_ignored) ... ok
+test_malformed_envelope (test_hygiene.ValidationTests.test_malformed_envelope) ... ok
+test_malformed_payloads (test_hygiene.ValidationTests.test_malformed_payloads) ... ok
+test_rejected_events_do_not_move_now (test_hygiene.ValidationTests.test_rejected_events_do_not_move_now) ... ok
+test_unknown_or_missing_type (test_hygiene.ValidationTests.test_unknown_or_missing_type) ... ok
+test_gate_agrees_with_oracle (test_oracle_property.OraclePropertyTest.test_gate_agrees_with_oracle) ... ok
+test_absent_fields_are_unchanged (test_proposals.AmendTests.test_absent_fields_are_unchanged) ... ok
+test_check_order (test_proposals.AmendTests.test_check_order) ... ok
+test_failed_amend_changes_nothing (test_proposals.AmendTests.test_failed_amend_changes_nothing) ... ok
+test_check_order (test_proposals.ProposeTests.test_check_order) ... ok
+test_empty_ci_ids_is_unknown_ci (test_proposals.ProposeTests.test_empty_ci_ids_is_unknown_ci) ... ok
+test_evidence_needs_active_runbook_per_ci_type (test_proposals.ProposeTests.test_evidence_needs_active_runbook_per_ci_type) ... ok
+test_happy_path (test_proposals.ProposeTests.test_happy_path) ... ok
+test_proposer_must_be_active_engineer (test_proposals.ProposeTests.test_proposer_must_be_active_engineer) ... ok
+test_proposer_team_is_frozen_at_proposal_time (test_proposals.ProposeTests.test_proposer_team_is_frozen_at_proposal_time) ... ok
+test_rejected_proposal_leaves_no_trace (test_proposals.ProposeTests.test_rejected_proposal_leaves_no_trace) ... ok
+test_window (test_proposals.ProposeTests.test_window) ... ok
+test_s04_amend (test_samples.HandCheckedExpectations.test_s04_amend) ... ok
+test_s05_validity (test_samples.HandCheckedExpectations.test_s05_validity) ... ok
+test_s06_gating (test_samples.HandCheckedExpectations.test_s06_gating) ... ok
+test_s07_hostile (test_samples.HandCheckedExpectations.test_s07_hostile) ... ok
+test_s01_to_s03_match_exactly (test_samples.PublishedExpectations.test_s01_to_s03_match_exactly) ... ok
+
+----------------------------------------------------------------------
+Ran 76 tests in 10.057s
+
+OK
+
+  oracle comparisons: {'satisfied': 460, 'not satisfied': 5501}
+
+== 2. Legacy defect tests against the ORIGINAL legacy code (expected: 7 failures)
+FAIL: test_D1_replayed_event_returns_first_result (legacy.test_defects.LegacyDefects.test_D1_replayed_event_returns_first_result)
+FAIL: test_D2_blast_radius_is_transitive (legacy.test_defects.LegacyDefects.test_D2_blast_radius_is_transitive)
+FAIL: test_D3_amended_content_voids_approval (legacy.test_defects.LegacyDefects.test_D3_amended_content_voids_approval)
+FAIL: test_D4_claimed_risk_does_not_lower_tier (legacy.test_defects.LegacyDefects.test_D4_claimed_risk_does_not_lower_tier)
+FAIL: test_D5_slot_assignment_is_optimal (legacy.test_defects.LegacyDefects.test_D5_slot_assignment_is_optimal)
+FAIL: test_D6_window_end_is_inclusive (legacy.test_defects.LegacyDefects.test_D6_window_end_is_inclusive)
+FAIL: test_D7_freeze_end_is_inclusive (legacy.test_defects.LegacyDefects.test_D7_freeze_end_is_inclusive)
+Ran 7 tests in 0.009s
+FAILED (failures=7)
+
+== 3. Legacy defect tests against the FIXED legacy code (expected: OK)
+test_D1_replayed_event_returns_first_result (legacy.test_defects.LegacyDefects.test_D1_replayed_event_returns_first_result) ... ok
+test_D2_blast_radius_is_transitive (legacy.test_defects.LegacyDefects.test_D2_blast_radius_is_transitive) ... ok
+test_D3_amended_content_voids_approval (legacy.test_defects.LegacyDefects.test_D3_amended_content_voids_approval) ... ok
+test_D4_claimed_risk_does_not_lower_tier (legacy.test_defects.LegacyDefects.test_D4_claimed_risk_does_not_lower_tier) ... ok
+test_D5_slot_assignment_is_optimal (legacy.test_defects.LegacyDefects.test_D5_slot_assignment_is_optimal) ... ok
+test_D6_window_end_is_inclusive (legacy.test_defects.LegacyDefects.test_D6_window_end_is_inclusive) ... ok
+test_D7_freeze_end_is_inclusive (legacy.test_defects.LegacyDefects.test_D7_freeze_end_is_inclusive) ... ok
+
+----------------------------------------------------------------------
+Ran 7 tests in 0.002s
+
+OK
+
+== 4. The legacy team's own suite against the FIXED code (expected: OK)
+........
+----------------------------------------------------------------------
+Ran 8 tests in 0.003s
+
+OK
+
+
+
+

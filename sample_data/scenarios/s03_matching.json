@@ -1,0 +1,238 @@
+{
+ "name": "s03_matching",
+ "events": [
+  {
+   "event_id": "s03_matching-001",
+   "type": "CI_UPSERT",
+   "tick": 295,
+   "payload": {
+    "ci_id": "ci-mailer",
+    "type": "vm",
+    "criticality": 2,
+    "team": "team-ops"
+   }
+  },
+  {
+   "event_id": "s03_matching-002",
+   "type": "CI_UPSERT",
+   "tick": 295,
+   "payload": {
+    "ci_id": "ci-gateway",
+    "type": "vm",
+    "criticality": 3,
+    "team": "team-ops"
+   }
+  },
+  {
+   "event_id": "s03_matching-003",
+   "type": "RUNBOOK_PUBLISH",
+   "tick": 295,
+   "payload": {
+    "runbook_id": "rb-vm",
+    "ci_type": "vm",
+    "status": "ACTIVE"
+   }
+  },
+  {
+   "event_id": "s03_matching-004",
+   "type": "USER_SET",
+   "tick": 295,
+   "payload": {
+    "user_id": "gita",
+    "roles": [
+     "ENGINEER"
+    ],
+    "team": "team-ops",
+    "active": true
+   }
+  },
+  {
+   "event_id": "s03_matching-005",
+   "type": "USER_SET",
+   "tick": 295,
+   "payload": {
+    "user_id": "bharat",
+    "roles": [
+     "MANAGER",
+     "CAB_MEMBER"
+    ],
+    "team": "team-gov",
+    "active": true
+   }
+  },
+  {
+   "event_id": "s03_matching-006",
+   "type": "USER_SET",
+   "tick": 295,
+   "payload": {
+    "user_id": "lata",
+    "roles": [
+     "MANAGER"
+    ],
+    "team": "team-gov2",
+    "active": true
+   }
+  },
+  {
+   "event_id": "s03_matching-007",
+   "type": "USER_SET",
+   "tick": 295,
+   "payload": {
+    "user_id": "dev",
+    "roles": [
+     "CAB_MEMBER"
+    ],
+    "team": "team-ops",
+    "active": true
+   }
+  },
+  {
+   "event_id": "s03_matching-008",
+   "type": "USER_SET",
+   "tick": 295,
+   "payload": {
+    "user_id": "chitra",
+    "roles": [
+     "CAB_CHAIR",
+     "MANAGER"
+    ],
+    "team": "team-board",
+    "active": true
+   }
+  },
+  {
+   "event_id": "s03_matching-009",
+   "type": "CHANGE_PROPOSE",
+   "tick": 298,
+   "payload": {
+    "change_id": "CH-L2",
+    "proposer": "gita",
+    "ci_ids": [
+     "ci-mailer"
+    ],
+    "window": {
+     "start": 298,
+     "end": 598
+    },
+    "runbook_ids": [
+     "rb-vm"
+    ]
+   }
+  },
+  {
+   "event_id": "s03_matching-010",
+   "type": "APPROVE",
+   "tick": 298,
+   "payload": {
+    "change_id": "CH-L2",
+    "approver": "bharat",
+    "content_hash": "75a816475058c91f"
+   }
+  },
+  {
+   "event_id": "s03_matching-011",
+   "type": "EXECUTE",
+   "tick": 298,
+   "payload": {
+    "change_id": "CH-L2",
+    "requester": "gita"
+   }
+  },
+  {
+   "event_id": "s03_matching-012",
+   "type": "APPROVE",
+   "tick": 298,
+   "payload": {
+    "change_id": "CH-L2",
+    "approver": "lata",
+    "content_hash": "75a816475058c91f"
+   }
+  },
+  {
+   "event_id": "s03_matching-013",
+   "type": "EXECUTE",
+   "tick": 298,
+   "payload": {
+    "change_id": "CH-L2",
+    "requester": "gita"
+   }
+  },
+  {
+   "event_id": "s03_matching-014",
+   "type": "CHANGE_PROPOSE",
+   "tick": 298,
+   "payload": {
+    "change_id": "CH-L3",
+    "proposer": "gita",
+    "ci_ids": [
+     "ci-gateway"
+    ],
+    "window": {
+     "start": 298,
+     "end": 598
+    },
+    "runbook_ids": [
+     "rb-vm"
+    ]
+   }
+  },
+  {
+   "event_id": "s03_matching-015",
+   "type": "APPROVE",
+   "tick": 298,
+   "payload": {
+    "change_id": "CH-L3",
+    "approver": "lata",
+    "content_hash": "c72f07247520b79a"
+   }
+  },
+  {
+   "event_id": "s03_matching-016",
+   "type": "APPROVE",
+   "tick": 298,
+   "payload": {
+    "change_id": "CH-L3",
+    "approver": "dev",
+    "content_hash": "c72f07247520b79a"
+   }
+  },
+  {
+   "event_id": "s03_matching-017",
+   "type": "APPROVE",
+   "tick": 298,
+   "payload": {
+    "change_id": "CH-L3",
+    "approver": "chitra",
+    "content_hash": "c72f07247520b79a"
+   }
+  },
+  {
+   "event_id": "s03_matching-018",
+   "type": "EXECUTE",
+   "tick": 298,
+   "payload": {
+    "change_id": "CH-L3",
+    "requester": "gita"
+   }
+  },
+  {
+   "event_id": "s03_matching-019",
+   "type": "APPROVE",
+   "tick": 298,
+   "payload": {
+    "change_id": "CH-L3",
+    "approver": "bharat",
+    "content_hash": "c72f07247520b79a"
+   }
+  },
+  {
+   "event_id": "s03_matching-020",
+   "type": "EXECUTE",
+   "tick": 298,
+   "payload": {
+    "change_id": "CH-L3",
+    "requester": "gita"
+   }
+  }
+ ]
+}

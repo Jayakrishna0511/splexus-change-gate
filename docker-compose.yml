@@ -1,0 +1,12 @@
+services:
+  changegate:
+    build: .
+    init: true                   # forwards stop signals, so a restart is quick
+    ports:
+      - "${GATE_PORT:-8080}:8080"   # GATE_PORT is optional (default 8080)
+    volumes:
+      - gate-data:/data          # the event log lives here and survives restarts
+    restart: unless-stopped
+
+volumes:
+  gate-data:

@@ -1,0 +1,61 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 560" font-family="Segoe UI, Arial, sans-serif" font-size="14" fill="#1f2933" role="img" aria-label="A change moves from PROPOSED to IMPLEMENTING only when EXECUTE passes eight checks in a fixed order; the first failed check decides the code.">
+  <defs>
+    <marker id="a" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="8" markerHeight="8" orient="auto">
+      <path d="M0 0 L10 5 L0 10 Z" fill="#52606d"/>
+    </marker>
+  </defs>
+  <rect width="1200" height="560" fill="#ffffff"/>
+  <text x="30" y="40" font-size="22" font-weight="600">Life of a change, and how EXECUTE decides</text>
+
+  <!-- states -->
+  <g fill="#eef4fc" stroke="#1d5fbf">
+    <rect x="200" y="90" width="150" height="50" rx="25"/>
+    <rect x="560" y="90" width="160" height="50" rx="25"/>
+    <rect x="930" y="70" width="180" height="40" rx="20"/>
+    <rect x="930" y="124" width="180" height="40" rx="20"/>
+    <rect x="200" y="190" width="150" height="40" rx="20"/>
+  </g>
+  <g text-anchor="middle" font-weight="600">
+    <text x="275" y="120">PROPOSED</text><text x="640" y="120">IMPLEMENTING</text>
+    <text x="1020" y="95">CLOSED_SUCCESS</text><text x="1020" y="149">CLOSED_FAILED</text><text x="275" y="215">CANCELLED</text>
+  </g>
+  <g stroke="#52606d" stroke-width="1.5" fill="none">
+    <line x1="40" y1="115" x2="198" y2="115" marker-end="url(#a)"/>
+    <line x1="350" y1="115" x2="558" y2="115" marker-end="url(#a)"/>
+    <path d="M720 115 H880 V90 H928" marker-end="url(#a)"/>
+    <path d="M880 115 V144 H928" marker-end="url(#a)"/>
+    <line x1="275" y1="140" x2="275" y2="188" marker-end="url(#a)"/>
+  </g>
+  <g font-size="13" text-anchor="middle">
+    <text x="115" y="105">CHANGE_PROPOSE</text><text x="454" y="105">EXECUTE: all 8 pass</text><text x="800" y="105">COMPLETE</text>
+  </g>
+  <text x="287" y="169" font-size="13">CANCEL</text>
+
+  <!-- checks -->
+  <text x="30" y="280" font-size="16" font-weight="600">EXECUTE runs these checks in this order. The first one that fails gives the answer.</text>
+  <g fill="#f5f7fa" stroke="#9aa5b1">
+    <rect x="30" y="300" width="255" height="96" rx="6"/><rect x="325" y="300" width="255" height="96" rx="6"/>
+    <rect x="620" y="300" width="255" height="96" rx="6"/><rect x="915" y="300" width="255" height="96" rx="6"/>
+    <rect x="30" y="436" width="255" height="96" rx="6"/><rect x="325" y="436" width="255" height="96" rx="6"/>
+    <rect x="620" y="436" width="255" height="96" rx="6"/><rect x="915" y="436" width="255" height="96" rx="6"/>
+  </g>
+  <g stroke="#52606d" stroke-width="1.5" fill="none">
+    <line x1="285" y1="348" x2="323" y2="348" marker-end="url(#a)"/><line x1="580" y1="348" x2="618" y2="348" marker-end="url(#a)"/>
+    <line x1="875" y1="348" x2="913" y2="348" marker-end="url(#a)"/>
+    <path d="M1042 396 V416 H157 V434" marker-end="url(#a)"/>
+    <line x1="285" y1="484" x2="323" y2="484" marker-end="url(#a)"/><line x1="580" y1="484" x2="618" y2="484" marker-end="url(#a)"/>
+    <line x1="875" y1="484" x2="913" y2="484" marker-end="url(#a)"/>
+  </g>
+  <g font-weight="600">
+    <text x="44" y="334">1. Change exists?</text><text x="339" y="334">2. Active engineer?</text>
+    <text x="634" y="334">3. Still PROPOSED?</text><text x="929" y="334">4. Enough valid approvals?</text>
+    <text x="44" y="470">5. Inside the time window?</text><text x="339" y="470">6. No freeze now?</text>
+    <text x="634" y="470">7. No overlapping change?</text><text x="929" y="470">8. Runbooks still ACTIVE?</text>
+  </g>
+  <g font-size="13" fill="#b42318">
+    <text x="44" y="370">no: UNKNOWN_CHANGE</text><text x="339" y="370">no: FORBIDDEN_ROLE</text>
+    <text x="634" y="370">no: BAD_STATE</text><text x="929" y="370">no: NEEDS_APPROVAL</text>
+    <text x="44" y="506">no: OUTSIDE_WINDOW</text><text x="339" y="506">no: FREEZE</text>
+    <text x="634" y="506">no: CONFLICT</text><text x="929" y="506">no: RUNBOOK_RETIRED</text>
+  </g>
+</svg>
