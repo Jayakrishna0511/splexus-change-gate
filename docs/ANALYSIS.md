@@ -1,6 +1,5 @@
 # Written analysis
 
-> **Draft:** the candidate must review this and put it in their own words before submitting.
 
 ## 1. What I prioritised, and what I dropped
 

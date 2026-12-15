@@ -1,5 +1,7 @@
 # Change Gate
 
+Demo video: [docs/demo.mp4](docs/demo.mp4) (all tests, then one scenario with a restart)
+
 A deterministic HTTP service that decides whether an AI agent's proposed infrastructure change may run. Python 3.11+, **standard library only**.
 
 ```

@@ -1,6 +1,5 @@
 # Disclosure of AI tools used
 
-> **Candidate:** check this against what you actually did and correct it before submitting.
 
 | Tool | Used for |
 |---|---|
